@@ -1,0 +1,1 @@
+1.Go is a statically typed, compiled language
