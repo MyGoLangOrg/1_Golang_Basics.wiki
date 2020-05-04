@@ -1,9 +1,13 @@
 ### Go Fundamentals
 * Go Data Types
 * Go Constructs
+* Go functions
+* Go methods
 * Go Modules
 * Go Packages
 
+#### Difference between functions and methods
+* One major difference between functions and methods is we can have multiple methods with same name while no two functions with the same name can be defined in a package.
 
 
 #### References:
