@@ -5,7 +5,12 @@
 * Go methods
 * Go Modules
 * Go Packages
+  * Declaring Package
+  * Two Types of go packages
+    1. executable package
+    1. util package
   * Importing Package
+  * Importing Third party Package
 #### Difference between functions and methods
 * One major difference between functions and methods is we can have multiple methods with same name while no two functions with the same name can be defined in a package.
 
