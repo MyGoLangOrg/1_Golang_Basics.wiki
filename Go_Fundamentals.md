@@ -3,6 +3,7 @@
    1. declaring a variable
    1. type inference
    1. short hand declaration
+* Go Error Handling
 * Go Constructs
 * Go functions
 * Go methods
