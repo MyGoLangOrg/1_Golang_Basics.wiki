@@ -1,5 +1,7 @@
 ### Go Fundamentals
 * Go Data Types
+   1. type inference
+   1. short hand declaration
 * Go Constructs
 * Go functions
 * Go methods
