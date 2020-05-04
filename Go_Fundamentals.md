@@ -6,6 +6,7 @@
 * Go functions
 * Go methods
 * Go Modules
+  * Module Anatomy
 * Go Packages
   * Declaring Package
   * Two Types of go packages
