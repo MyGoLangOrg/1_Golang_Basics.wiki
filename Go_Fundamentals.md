@@ -26,6 +26,7 @@
 #### References:
 * https://medium.com/rungo/variables-and-constants-in-go-programming-c715443fa788
 * https://www.golangprograms.com/go-language/struct.html
+* https://thenewstack.io/understanding-golang-type-system/
 * https://medium.com/rungo/anatomy-of-modules-in-go-c8274d215c16
 * https://medium.com/@fonseka.live/getting-started-with-go-modules-b3dac652066d
 * https://medium.com/rungo/everything-you-need-to-know-about-packages-in-go-b8bac62b74cc
