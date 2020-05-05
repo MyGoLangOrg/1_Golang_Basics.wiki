@@ -11,6 +11,7 @@
   * Module Anatomy
 * Go Packages 
   * Go standard Packages : https://golang.org/pkg/
+  * Go third party library
   * Declaring Package
   * Two Types of go packages
     1. executable package
@@ -20,6 +21,11 @@
 * Go File Handling
 * Go Channels
 * Go Routines
+* Go Dependency Management
+  * go.sum
+  * go.mod
+
+
 
 #### Go StructType
 * In Go, structs are the way to create user-defined concrete types. ... 
