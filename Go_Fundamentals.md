@@ -2,7 +2,7 @@
 * Go Data Types
    1. declaring a variable
    1. type inference
-   1. short hand declaration
+   1. shorthand declaration
 * Go Error Handling
 * Go Constructs
 * Go functions
@@ -19,6 +19,12 @@
 * Go File Handling
 * Go Channels
 * Go Routines
+
+#### Go Struct vs Type
+* In Go, structs are the way to create user-defined concrete types. ... 
+* Unlike other object-oriented languages, Go does not provide a “class” keyword. 
+* Instead, in Go you'll find structs — a lightweight version of classes. 
+
 #### Difference between functions and methods
 * One major difference between functions and methods is we can have multiple methods with same name while no two functions with the same name can be defined in a package.
 
