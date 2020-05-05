@@ -24,6 +24,7 @@
 * In Go, structs are the way to create user-defined concrete types. ... 
 * Unlike other object-oriented languages, Go does not provide a “class” keyword. 
 * Instead, in Go you'll find structs — a lightweight version of classes. 
+* A struct type is exported into other packages if the name of the struct starts with a capital letter
 
 #### Difference between functions and methods
 * One major difference between functions and methods is we can have multiple methods with same name while no two functions with the same name can be defined in a package.
