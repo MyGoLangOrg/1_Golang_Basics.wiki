@@ -9,7 +9,7 @@
 * Go methods
 * Go Modules
   * Module Anatomy
-* Go Packages
+* Go Packages : https://golang.org/pkg/
   * Declaring Package
   * Two Types of go packages
     1. executable package
