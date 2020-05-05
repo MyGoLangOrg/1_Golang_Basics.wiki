@@ -20,7 +20,7 @@
 * Go Channels
 * Go Routines
 
-#### Go Struct vs Type
+#### Go StructType
 * In Go, structs are the way to create user-defined concrete types. ... 
 * Unlike other object-oriented languages, Go does not provide a “class” keyword. 
 * Instead, in Go you'll find structs — a lightweight version of classes. 
