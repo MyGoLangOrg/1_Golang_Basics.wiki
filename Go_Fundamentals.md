@@ -4,6 +4,11 @@
    1. declaring a variable
    1. type inference
    1. shorthand declaration
+* Conditionals
+* Go Loops
+* Arrays and Slices
+* Maps
+* Structs
 * Go Error Handling
 * Go Constructs
 * Go functions
