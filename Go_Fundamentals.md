@@ -44,6 +44,7 @@
 
 
 #### References:
+* Cheat Sheets:  https://devhints.io/go
 * https://medium.com/rungo/variables-and-constants-in-go-programming-c715443fa788
 * https://www.golangprograms.com/go-language/struct.html
 * https://thenewstack.io/understanding-golang-type-system/
