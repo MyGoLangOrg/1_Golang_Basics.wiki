@@ -1,4 +1,5 @@
 ### Go Fundamentals
+* Go Variables
 * Go Data Types
    1. declaring a variable
    1. type inference
