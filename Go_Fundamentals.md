@@ -1,4 +1,7 @@
 ### Go Fundamentals
+#### Go Keywords
+* Go has far fewer keywords
+
 * Go Variables
 * Go Data Types
    1. declaring a variable
